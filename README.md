@@ -190,6 +190,9 @@ Generated via **RTL Analysis → Open Elaborated Design → Schematic (F4)**
 Shows: 193 cells, 103 I/O ports, 297 nets including FSM flip-flops,
 address decode MUXes, and 4× RTL_REG_ASYNC register blocks.
 
+
+<img width="704" height="600" alt="image" src="https://github.com/user-attachments/assets/fde49362-cde1-431b-882d-f4132c386c0c" />
+
 ### Simulation Waveform
 Clean waveform showing:
 - `PCLK` toggling at 100MHz
@@ -221,5 +224,5 @@ Clean waveform showing:
 
 ## 👤 Author
 
-DV Jr VLSI Engineer — learning verification with APB as the first project,
+DV Souptik Roy, Jr VLSI Engineer
 progressing toward MIPI DSI protocol verification.
