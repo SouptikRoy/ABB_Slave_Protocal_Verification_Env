@@ -1,0 +1,39 @@
+# Vivado / xsim artifacts
+*.jou
+*.log
+*.pb
+*.wdb
+xsim.dir/
+.Xil/
+*.str
+
+# Questa / ModelSim artifacts
+work/
+transcript
+vsim.wlf
+*.ucdb
+
+# VCS artifacts
+csrc/
+simv
+simv.daidir/
+*.vpd
+*.fsdb
+
+# Waveform dumps
+sim/waves/*.vcd
+sim/waves/*.fsdb
+sim/waves/*.vpd
+
+# Vivado project files (keep only source)
+*.xpr
+*.bit
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+
+# OS artifacts
+.DS_Store
+Thumbs.db

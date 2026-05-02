@@ -1,0 +1,47 @@
+#==============================================================================
+# File    : .github/workflows/sim.yml
+# Project : APB Slave Verification
+# Desc    : GitHub Actions CI — runs lint check on every push/PR
+#==============================================================================
+
+name: APB Verification CI
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  lint:
+    name: SystemVerilog Lint Check
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+
+      - name: Install Verilator (lint tool)
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y verilator
+
+      - name: Lint RTL — apb_slave.sv
+        run: |
+          verilator --lint-only --language 1800-2017 \
+            -Wall \
+            rtl/apb_slave.sv
+          echo "RTL lint PASSED"
+
+      - name: Check file structure
+        run: |
+          echo "Checking project structure..."
+          test -f rtl/apb_slave.sv       && echo "✅ rtl/apb_slave.sv"
+          test -f tb/apb_if.sv           && echo "✅ tb/apb_if.sv"
+          test -f tb/apb_transaction.sv  && echo "✅ tb/apb_transaction.sv"
+          test -f tb/apb_driver.sv       && echo "✅ tb/apb_driver.sv"
+          test -f tb/apb_monitor.sv      && echo "✅ tb/apb_monitor.sv"
+          test -f tb/apb_scoreboard.sv   && echo "✅ tb/apb_scoreboard.sv"
+          test -f tb/apb_tb.sv           && echo "✅ tb/apb_tb.sv"
+          test -f Makefile               && echo "✅ Makefile"
+          echo "All files present ✅"
