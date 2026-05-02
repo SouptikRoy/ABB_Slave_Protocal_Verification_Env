@@ -193,6 +193,9 @@ address decode MUXes, and 4× RTL_REG_ASYNC register blocks.
 
 <img width="704" height="600" alt="image" src="https://github.com/user-attachments/assets/fde49362-cde1-431b-882d-f4132c386c0c" />
 
+<img width="1423" height="840" alt="image" src="https://github.com/user-attachments/assets/ffe5ec3b-a941-4315-9dc4-606247b6e0f9" />
+
+
 ### Simulation Waveform
 Clean waveform showing:
 - `PCLK` toggling at 100MHz
@@ -201,6 +204,7 @@ Clean waveform showing:
 - 4 read-back transactions with correct `PRDATA`
 - `PREADY` pulsing once per transfer
 - Final `FF000000` write asserting `PSLVERR`
+<img width="1400" height="852" alt="image" src="https://github.com/user-attachments/assets/89d111ee-50e3-4026-a62a-e97fe173f98a" />
 
 ---
 
@@ -224,5 +228,5 @@ Clean waveform showing:
 
 ## 👤 Author
 
-DV Souptik Roy, Jr VLSI Engineer
+Souptik Roy, Jr VLSI Engineer DV
 progressing toward MIPI DSI protocol verification.
